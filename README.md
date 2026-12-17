@@ -1,7 +1,7 @@
-# OM 620: Supply Chain Analytics — Safety Stock Calculation Project
+# OM 620: Tools & Technologies for Business Analytics — Safety Stock Calculation Project
 
 ## Overview
-This repository houses the data pipelines, SQLite database queries, and Python analytical notebooks for **OM 620: Supply Chain Analytics**. The primary objective of this project is to determine optimal **SKU-level safety stock levels** across varying customer service targets by cleaning raw ERP transaction logs, calculating historical lead-time variability, and evaluating demand uncertainty.
+This repository houses the data pipelines, SQLite database queries, and Python analytical notebooks for **OM 620: Tools & Technologies for Business Analytics**. The primary objective of this project is to determine optimal **SKU-level safety stock levels** across varying customer service targets by cleaning raw ERP transaction logs, calculating historical lead-time variability, and evaluating demand uncertainty.
 
 ## Repository Structure
 * **[data/](https://github.com/smmittman/om-620-assignments/tree/main/data)**: Raw transaction logs, supplier lead-time records, and SKU metadata tables.
@@ -15,7 +15,7 @@ This repository houses the data pipelines, SQLite database queries, and Python a
 To calculate accurate safety stock buffers, the core assignment questions were translated into a five-step analytical pipeline:
 
 ### Step 1: Data Consolidation & Schema Integration
-* **Core Question:** *How do we unify fragmented inventory, purchasing, and sales records into a single source of truth?*
+* **Core Question:** *How can fragmented inventory, purchasing, and sales records be unified into a single source of truth?*
 * **Task Execution:** Used SQLite (`UNION ALL` and `LEFT JOIN`) and `pandas` to combine multiple data tables from the `data/` directory into a unified analytical dataset, resolving missing values, standardizing date formats, and validating SKU keys.
 
 ### Step 2: Lead-Time Extraction & Variability Modeling
